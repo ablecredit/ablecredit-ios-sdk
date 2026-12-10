@@ -10,6 +10,34 @@ audio, and generate reports. This repository hosts the package manifest and rele
 - iOS 15 or later
 - Xcode 15 or later
 
+## Integration steps
+
+You need three values from AbleCredit before you start: an **SDK key**, a **user id** and the
+**base URL** of the AbleCredit server.
+
+1. **Add the package.** In Xcode choose **File → Add Package Dependencies…**, enter
+   `https://github.com/ablecredit/ablecredit-ios-sdk`, and add the **AbleCredit** product to your
+   app target. See [Installation](#installation).
+2. **Add the permission texts to `Info.plist`:** `NSCameraUsageDescription`,
+   `NSMicrophoneUsageDescription` and `NSLocationWhenInUseUsageDescription`. See
+   [App setup](#app-setup).
+3. **Configure the SDK once, at app start.** Call `AbleCreditCore.shared.configure(sdkKey:userId:baseURL:)`.
+   The first configure with a new key needs internet. See [Quick start](#quick-start).
+4. **Forward background uploads.** Implement `handleEventsForBackgroundURLSession` in your app
+   delegate and pass the event to the SDK, so uploads finish after the app is closed. See
+   [App setup](#app-setup).
+5. **Start the flow.** Build an `AbleCreditFlowConfig` with a case target and the steps you want
+   (`.recordAudio`, `.allPhotos`, `.generateReport`), then call
+   `AbleCreditScreens.startCaseFlow(from:config:)`. See
+   [Bundled screens](#bundled-screens-product-ablecredit). To build your own screens, use the
+   headless `AbleCreditCore` API from [Quick start](#quick-start) instead.
+6. **Test on a real device.** The simulator has no camera, so photo capture falls back to the photo
+   library, and audio recording needs a device.
+7. **On logout,** call `clearSdkData()` before configuring a different user.
+
+A complete working app is in the
+[sample project](https://github.com/ablecredit/manual-sdk-ios-client).
+
 ## Installation
 
 ### Xcode
