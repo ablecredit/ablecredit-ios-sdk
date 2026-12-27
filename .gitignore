@@ -4,4 +4,6 @@
 .ua/.trash-*
 graphify-out/.graphify_python
 graphify-out/.graphify_root
-graphify-out/cache/hook_sessions/
+# Generator caches: rebuilt by the tools (keep in the CI runner cache, not git)
+.ua/cache/
+graphify-out/cache/
