@@ -1,0 +1,7 @@
+# Understand Anything / graphify scratch (machine-local)
+.ua/intermediate/
+.ua/tmp/
+.ua/.trash-*
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/cache/hook_sessions/
