@@ -1,0 +1,710 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "project": {
+    "name": "ablecredit-ios-sdk",
+    "is_monorepo": false,
+    "total_files": 28,
+    "entry_points": [],
+    "packages": [],
+    "tech_stack": [],
+    "entry_candidates": [],
+    "graph_mode": "flow"
+  },
+  "nodes": [
+    {
+      "id": "file:.claude/settings.json",
+      "type": "config",
+      "filePath": ".claude/settings.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 17,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 0,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: settings.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:.ua/code-lessons.json",
+      "type": "config",
+      "filePath": ".ua/code-lessons.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 102,
+      "complexity": "moderate",
+      "pagerank": 0.030581,
+      "communityId": 1,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: code-lessons.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:.ua/fingerprints.json",
+      "type": "config",
+      "filePath": ".ua/fingerprints.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 60,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 2,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: fingerprints.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:.ua/knowledge-graph.json",
+      "type": "config",
+      "filePath": ".ua/knowledge-graph.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 197,
+      "complexity": "moderate",
+      "pagerank": 0.030581,
+      "communityId": 3,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: knowledge-graph.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:.ua/meta.json",
+      "type": "config",
+      "filePath": ".ua/meta.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 3,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 4,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: meta.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:CLAUDE.md",
+      "type": "document",
+      "filePath": "CLAUDE.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 42,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 5,
+      "tags": [],
+      "summary": "Repository instructions and context for AI coding agents.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:Package.swift",
+      "type": "file",
+      "filePath": "Package.swift",
+      "language": "swift",
+      "symbolCount": 1,
+      "lineCount": 34,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 6,
+      "tags": [],
+      "summary": "Application module Package (1 symbols)."
+    },
+    {
+      "id": "file:README.md",
+      "type": "document",
+      "filePath": "README.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 197,
+      "complexity": "moderate",
+      "pagerank": 0.030581,
+      "communityId": 7,
+      "tags": [],
+      "summary": "Project overview and entry point for new readers.",
+      "primaryOwner": "akshaykap11"
+    },
+    {
+      "id": "file:Sources/AbleCredit/Exports.swift",
+      "type": "file",
+      "filePath": "Sources/AbleCredit/Exports.swift",
+      "language": "swift",
+      "symbolCount": 0,
+      "lineCount": 4,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 8,
+      "tags": [],
+      "summary": "Application module Exports."
+    },
+    {
+      "id": "file:codewiki/api-reference.md",
+      "type": "document",
+      "filePath": "codewiki/api-reference.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 45,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 9,
+      "tags": [],
+      "summary": "Documentation: api-reference.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/architecture.md",
+      "type": "document",
+      "filePath": "codewiki/architecture.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 43,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 10,
+      "tags": [],
+      "summary": "Documentation: architecture.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/commands.md",
+      "type": "document",
+      "filePath": "codewiki/commands.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 7,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 11,
+      "tags": [],
+      "summary": "Documentation: commands.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/glossary.md",
+      "type": "document",
+      "filePath": "codewiki/glossary.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 15,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 12,
+      "tags": [],
+      "summary": "Documentation: glossary.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/overview.md",
+      "type": "document",
+      "filePath": "codewiki/overview.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 37,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 13,
+      "tags": [],
+      "summary": "Documentation: overview.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/user-flows/bundled-flow.md",
+      "type": "document",
+      "filePath": "codewiki/user-flows/bundled-flow.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 13,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 14,
+      "tags": [],
+      "summary": "Documentation: bundled-flow.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/user-flows/headless-flow.md",
+      "type": "document",
+      "filePath": "codewiki/user-flows/headless-flow.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 15,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 15,
+      "tags": [],
+      "summary": "Documentation: headless-flow.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:codewiki/user-flows/index.md",
+      "type": "document",
+      "filePath": "codewiki/user-flows/index.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 4,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 16,
+      "tags": [],
+      "summary": "Documentation: index.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/c4/containers.md",
+      "type": "document",
+      "filePath": "docs/c4/containers.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 25,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 17,
+      "tags": [],
+      "summary": "Documentation: containers.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/c4/context.md",
+      "type": "document",
+      "filePath": "docs/c4/context.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 18,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 18,
+      "tags": [],
+      "summary": "Documentation: context.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/wiki/README.md",
+      "type": "document",
+      "filePath": "docs/wiki/README.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 7,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 19,
+      "tags": [],
+      "summary": "Project overview and entry point for new readers.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/wiki/integration.md",
+      "type": "document",
+      "filePath": "docs/wiki/integration.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 23,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 20,
+      "tags": [],
+      "summary": "Documentation: integration.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/wiki/overview.md",
+      "type": "document",
+      "filePath": "docs/wiki/overview.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 15,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 21,
+      "tags": [],
+      "summary": "Documentation: overview.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/wiki/package-structure.md",
+      "type": "document",
+      "filePath": "docs/wiki/package-structure.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 18,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 22,
+      "tags": [],
+      "summary": "Documentation: package-structure.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:docs/wiki/public-api.md",
+      "type": "document",
+      "filePath": "docs/wiki/public-api.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 9,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 23,
+      "tags": [],
+      "summary": "Documentation: public-api.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:graphify-out/GRAPH_REPORT.md",
+      "type": "document",
+      "filePath": "graphify-out/GRAPH_REPORT.md",
+      "language": "markdown",
+      "symbolCount": 0,
+      "lineCount": 119,
+      "complexity": "moderate",
+      "pagerank": 0.030581,
+      "communityId": 24,
+      "tags": [],
+      "summary": "Documentation: GRAPH_REPORT.md.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:graphify-out/graph.html",
+      "type": "file",
+      "filePath": "graphify-out/graph.html",
+      "language": "html",
+      "symbolCount": 0,
+      "lineCount": 1174,
+      "complexity": "complex",
+      "pagerank": 0.030581,
+      "communityId": 25,
+      "tags": [],
+      "summary": "Application module graph.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:graphify-out/graph.json",
+      "type": "config",
+      "filePath": "graphify-out/graph.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 425,
+      "complexity": "moderate",
+      "pagerank": 0.030581,
+      "communityId": 26,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: graph.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    },
+    {
+      "id": "file:graphify-out/manifest.json",
+      "type": "config",
+      "filePath": "graphify-out/manifest.json",
+      "language": "json",
+      "symbolCount": 0,
+      "lineCount": 15,
+      "complexity": "simple",
+      "pagerank": 0.030581,
+      "communityId": 27,
+      "tags": [
+        "config"
+      ],
+      "summary": "Configuration file: manifest.json.",
+      "primaryOwner": "Sourcebot Architecture Smoke"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Package.swift",
+      "target": "file:external:PackageDescription",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:Sources/AbleCredit/Exports.swift",
+      "target": "file:external:AbleCreditCore",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:Sources/AbleCredit/Exports.swift",
+      "target": "file:external:AbleCreditUI",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:Sources/AbleCredit/Exports.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.8,
+      "hint": "doc_path"
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:codewiki/api-reference.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:codewiki/architecture.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:codewiki/commands.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:codewiki/glossary.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/overview.md",
+      "target": "file:codewiki/user-flows/index.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/user-flows/index.md",
+      "target": "file:codewiki/user-flows/bundled-flow.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:codewiki/user-flows/index.md",
+      "target": "file:codewiki/user-flows/headless-flow.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:docs/wiki/README.md",
+      "target": "file:Sources/AbleCredit/Exports.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.8,
+      "hint": "doc_path"
+    },
+    {
+      "source": "file:docs/wiki/README.md",
+      "target": "file:docs/wiki/integration.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:docs/wiki/README.md",
+      "target": "file:docs/wiki/overview.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:docs/wiki/README.md",
+      "target": "file:docs/wiki/package-structure.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:docs/wiki/README.md",
+      "target": "file:docs/wiki/public-api.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 1.0,
+      "hint": "doc_link"
+    },
+    {
+      "source": "file:docs/wiki/package-structure.md",
+      "target": "file:Sources/AbleCredit/Exports.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.8,
+      "hint": "doc_path"
+    },
+    {
+      "source": "file:docs/wiki/package-structure.md",
+      "target": "file:graphify-out/graph.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.8,
+      "hint": "doc_path"
+    },
+    {
+      "source": "file:docs/wiki/public-api.md",
+      "target": "file:codewiki/api-reference.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.8,
+      "hint": "doc_path"
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:application",
+      "name": "Application",
+      "description": "",
+      "nodeIds": [
+        "file:CLAUDE.md",
+        "file:Package.swift",
+        "file:README.md",
+        "file:Sources/AbleCredit/Exports.swift",
+        "file:codewiki/api-reference.md",
+        "file:codewiki/architecture.md",
+        "file:codewiki/commands.md",
+        "file:codewiki/glossary.md",
+        "file:codewiki/overview.md",
+        "file:codewiki/user-flows/bundled-flow.md",
+        "file:codewiki/user-flows/headless-flow.md",
+        "file:codewiki/user-flows/index.md",
+        "file:graphify-out/GRAPH_REPORT.md",
+        "file:graphify-out/graph.html",
+        "file:graphify-out/graph.json",
+        "file:graphify-out/manifest.json"
+      ],
+      "display_order": 0,
+      "order_basis": "canonical"
+    },
+    {
+      "id": "layer:config",
+      "name": "Config",
+      "description": "",
+      "nodeIds": [
+        "file:.claude/settings.json",
+        "file:.ua/code-lessons.json",
+        "file:.ua/fingerprints.json",
+        "file:.ua/knowledge-graph.json",
+        "file:.ua/meta.json"
+      ],
+      "display_order": 1,
+      "order_basis": "canonical"
+    },
+    {
+      "id": "layer:docs-tooling",
+      "name": "Docs & Tooling",
+      "description": "",
+      "nodeIds": [
+        "file:docs/c4/containers.md",
+        "file:docs/c4/context.md",
+        "file:docs/wiki/README.md",
+        "file:docs/wiki/integration.md",
+        "file:docs/wiki/overview.md",
+        "file:docs/wiki/package-structure.md",
+        "file:docs/wiki/public-api.md"
+      ],
+      "display_order": 2,
+      "order_basis": "canonical"
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "target_path": "README.md",
+      "page_type": "repo_overview",
+      "title": "README.md",
+      "depth": 0,
+      "kind": "overview",
+      "reason": "Start here for the end-to-end picture before diving into the code.",
+      "layer_id": "layer:application"
+    },
+    {
+      "order": 2,
+      "target_path": "Sources/AbleCredit/Exports.swift",
+      "page_type": "file_page",
+      "title": "Exports.swift",
+      "depth": 0,
+      "kind": "code",
+      "reason": "The walk's anchor \u2014 its imports fan out the widest in a repo with no single entry point.",
+      "layer_id": "layer:application"
+    }
+  ],
+  "modules": [
+    {
+      "id": "module:application",
+      "name": "Application",
+      "path": "",
+      "layerId": "layer:application",
+      "nodeIds": [
+        "file:CLAUDE.md",
+        "file:Package.swift",
+        "file:README.md",
+        "file:Sources/AbleCredit/Exports.swift",
+        "file:codewiki/api-reference.md",
+        "file:codewiki/architecture.md",
+        "file:codewiki/commands.md",
+        "file:codewiki/glossary.md",
+        "file:codewiki/overview.md",
+        "file:codewiki/user-flows/bundled-flow.md",
+        "file:codewiki/user-flows/headless-flow.md",
+        "file:codewiki/user-flows/index.md",
+        "file:graphify-out/GRAPH_REPORT.md",
+        "file:graphify-out/graph.html",
+        "file:graphify-out/graph.json",
+        "file:graphify-out/manifest.json"
+      ],
+      "wholeLayer": true,
+      "language": "markdown"
+    },
+    {
+      "id": "module:config",
+      "name": "Config",
+      "path": "",
+      "layerId": "layer:config",
+      "nodeIds": [
+        "file:.claude/settings.json",
+        "file:.ua/code-lessons.json",
+        "file:.ua/fingerprints.json",
+        "file:.ua/knowledge-graph.json",
+        "file:.ua/meta.json"
+      ],
+      "wholeLayer": true,
+      "language": "json"
+    },
+    {
+      "id": "module:docs",
+      "name": "Docs & Tooling",
+      "path": "docs",
+      "layerId": "layer:docs-tooling",
+      "nodeIds": [
+        "file:docs/c4/containers.md",
+        "file:docs/c4/context.md",
+        "file:docs/wiki/README.md",
+        "file:docs/wiki/integration.md",
+        "file:docs/wiki/overview.md",
+        "file:docs/wiki/package-structure.md",
+        "file:docs/wiki/public-api.md"
+      ],
+      "wholeLayer": true,
+      "language": "markdown"
+    }
+  ]
+}

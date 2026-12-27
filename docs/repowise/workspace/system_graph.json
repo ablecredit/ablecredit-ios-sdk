@@ -1,0 +1,4933 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-27T14:29:42.273737+00:00",
+  "repo_provenance": {
+    "ableedgeai_android": {
+      "head": "2690f7816a9702cb27dc35ed25d57758197b22ca",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ablecredit-ios": {
+      "head": "d4d41405058bf7e76815e961205cb286c0c423da",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ablecredit-ios-sdk": {
+      "head": "0af216b0dbd20609b6734af96b94a70b47a871b9",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ablecredit_appv2": {
+      "head": "2ec097d8ba5ab69eb8a58cff5360d16e1b6cfdf8",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ablecredit_infra": {
+      "head": "061e9ee3e53240ddd60142f3fd140c67ace0c7d5",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ablecredit_sdk": {
+      "head": "3bb4369d645bfdc0ac711be77e83ee34e68c3c64",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "ai-node-executor": {
+      "head": "3d4bb60256f453316974e87cae05d8fdc84ab777",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "app-sdk-flutter-client": {
+      "head": "fda4a864fd21729f6c7080b4ace06519da1db0bb",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "app-sdk-java-client": {
+      "head": "8027000b867c4b53ae3e7a54d76ecb772787c9b8",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "app-sdk-kotlin-client": {
+      "head": "d957e905f6d70184ad30d5779cf41b4cef180dbc",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "collector": {
+      "head": "1586dce4225fc367e5f3ae86b45ed9257c1d9dfc",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "infra101": {
+      "head": "e5eec5928f991e644e45e1f1870c5fc3d6ed3292",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "task-backend": {
+      "head": "adde6007367ba9ac7614ab6e1f85e7763ef8aa23",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "vkyc": {
+      "head": "6148f714cd694934ec9adb2132ccc9fb4b38ae14",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "workflow-executor": {
+      "head": "a6603e3bd117fb62e58d05bfa2d9f3907a09e8c7",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    },
+    "workflow_backend": {
+      "head": "2c3f6c4c6971451192f5333b271c344bc189c682",
+      "extracted_at": "2026-12-27T14:29:42.198055+00:00",
+      "config_fp": "3464d9668bc6ce5a"
+    }
+  },
+  "nodes": [
+    {
+      "id": "ablecredit-ios",
+      "repo": "ablecredit-ios",
+      "service_path": null,
+      "name": "ablecredit-ios",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "ablecredit-ios-sdk",
+      "repo": "ablecredit-ios-sdk",
+      "service_path": null,
+      "name": "ablecredit-ios-sdk",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "ablecredit_appv2",
+      "repo": "ablecredit_appv2",
+      "service_path": null,
+      "name": "ablecredit_appv2",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "ablecredit_sdk",
+      "repo": "ablecredit_sdk",
+      "service_path": null,
+      "name": "ablecredit_sdk",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "ablecredit_sdk::app",
+      "repo": "ablecredit_sdk",
+      "service_path": "app",
+      "name": "app",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "ablecredit_sdk::lib",
+      "repo": "ablecredit_sdk",
+      "service_path": "lib",
+      "name": "lib",
+      "kind": "service",
+      "provider_count": 3,
+      "consumer_count": 6,
+      "contract_types": [
+        "data"
+      ],
+      "is_orphan_provider": true,
+      "is_orphan_consumer": true,
+      "is_isolated": false
+    },
+    {
+      "id": "ai-node-executor",
+      "repo": "ai-node-executor",
+      "service_path": null,
+      "name": "ai-node-executor",
+      "kind": "service",
+      "provider_count": 12,
+      "consumer_count": 0,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": true,
+      "is_orphan_consumer": false,
+      "is_isolated": true
+    },
+    {
+      "id": "app-sdk-flutter-client",
+      "repo": "app-sdk-flutter-client",
+      "service_path": null,
+      "name": "app-sdk-flutter-client",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "app-sdk-flutter-client::android/app",
+      "repo": "app-sdk-flutter-client",
+      "service_path": "android/app",
+      "name": "app",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "app-sdk-java-client::app",
+      "repo": "app-sdk-java-client",
+      "service_path": "app",
+      "name": "app",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "app-sdk-kotlin-client",
+      "repo": "app-sdk-kotlin-client",
+      "service_path": null,
+      "name": "app-sdk-kotlin-client",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "app-sdk-kotlin-client::app",
+      "repo": "app-sdk-kotlin-client",
+      "service_path": "app",
+      "name": "app",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 0,
+      "contract_types": [],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "collector",
+      "repo": "collector",
+      "service_path": null,
+      "name": "collector",
+      "kind": "service",
+      "provider_count": 319,
+      "consumer_count": 18,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": true,
+      "is_orphan_consumer": true,
+      "is_isolated": true
+    },
+    {
+      "id": "task-backend",
+      "repo": "task-backend",
+      "service_path": null,
+      "name": "task-backend",
+      "kind": "service",
+      "provider_count": 124,
+      "consumer_count": 6,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": true,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "vkyc::data-push",
+      "repo": "vkyc",
+      "service_path": "data-push",
+      "name": "data-push",
+      "kind": "service",
+      "provider_count": 0,
+      "consumer_count": 3,
+      "contract_types": [
+        "topic"
+      ],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "vkyc::vkyc-core",
+      "repo": "vkyc",
+      "service_path": "vkyc-core",
+      "name": "vkyc-core",
+      "kind": "service",
+      "provider_count": 20,
+      "consumer_count": 2,
+      "contract_types": [
+        "http",
+        "topic"
+      ],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": true,
+      "is_isolated": false
+    },
+    {
+      "id": "vkyc::websocket_proxy",
+      "repo": "vkyc",
+      "service_path": "websocket_proxy",
+      "name": "websocket_proxy",
+      "kind": "service",
+      "provider_count": 4,
+      "consumer_count": 0,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": true,
+      "is_orphan_consumer": false,
+      "is_isolated": true
+    },
+    {
+      "id": "workflow-executor",
+      "repo": "workflow-executor",
+      "service_path": null,
+      "name": "workflow-executor",
+      "kind": "service",
+      "provider_count": 4,
+      "consumer_count": 0,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    },
+    {
+      "id": "workflow_backend",
+      "repo": "workflow_backend",
+      "service_path": null,
+      "name": "workflow_backend",
+      "kind": "service",
+      "provider_count": 43,
+      "consumer_count": 0,
+      "contract_types": [
+        "http"
+      ],
+      "is_orphan_provider": false,
+      "is_orphan_consumer": false,
+      "is_isolated": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "ablecredit-ios->ablecredit-ios-sdk:co_change",
+      "source": "ablecredit-ios",
+      "target": "ablecredit-ios-sdk",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.645,
+      "weight": 1,
+      "structural": false,
+      "contract_refs": [
+        "Package.swift~README.md"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_appv2->ablecredit_sdk::app:co_change",
+      "source": "ablecredit_appv2",
+      "target": "ablecredit_sdk::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.417,
+      "weight": 2,
+      "structural": false,
+      "contract_refs": [
+        "v2/lib/loans/ui/loan_list_component.dart~app/src/main/java/com/ablecredit/testapp/ui/scenarios/ScenariosFragment.kt",
+        "v2/lib/forms/components/image_ui/image_component.dart~app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk->app-sdk-kotlin-client:co_change",
+      "source": "ablecredit_sdk",
+      "target": "app-sdk-kotlin-client",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.5,
+      "weight": 1,
+      "structural": false,
+      "contract_refs": [
+        ".gitignore~.gitignore"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::app->app-sdk-flutter-client::android/app:co_change",
+      "source": "ablecredit_sdk::app",
+      "target": "app-sdk-flutter-client::android/app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.488,
+      "weight": 11,
+      "structural": false,
+      "contract_refs": [
+        "app/build.gradle.kts~android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~android/app/build.gradle.kts",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+        "app/src/main/AndroidManifest.xml~android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+        "app/build.gradle.kts~android/app/build.gradle.kts",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~android/app/src/main/res/values/colors.xml",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~android/app/src/main/res/values/colors.xml",
+        "app/build.gradle.kts~android/app/src/main/res/values/colors.xml",
+        "app/src/main/AndroidManifest.xml~android/app/src/main/res/values/colors.xml",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~android/app/src/main/res/values/colors.xml"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::app->app-sdk-flutter-client:co_change",
+      "source": "ablecredit_sdk::app",
+      "target": "app-sdk-flutter-client",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.402,
+      "weight": 10,
+      "structural": false,
+      "contract_refs": [
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~lib/ablecredit-bridge.dart",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~lib/ablecredit-bridge.dart",
+        "app/build.gradle.kts~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "app/build.gradle.kts~lib/ablecredit-bridge.dart",
+        "app/src/main/AndroidManifest.xml~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "app/src/main/AndroidManifest.xml~lib/ablecredit-bridge.dart",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~lib/ablecredit-bridge.dart"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::app->app-sdk-java-client::app:co_change",
+      "source": "ablecredit_sdk::app",
+      "target": "app-sdk-java-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.554,
+      "weight": 42,
+      "structural": false,
+      "contract_refs": [
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/AbleCreditRepository.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/DropdownItemsRepository.java",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::app->app-sdk-kotlin-client::app:co_change",
+      "source": "ablecredit_sdk::app",
+      "target": "app-sdk-kotlin-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.503,
+      "weight": 34,
+      "structural": false,
+      "contract_refs": [
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/UserSdkConfiguration.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+        "app/src/main/AndroidManifest.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/AndroidManifest.xml",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/SampleLoanCaseData.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+        "app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/ui/dashboard/DashboardActivity.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt~app/src/main/java/com/example/sdk_sample_kotlin/MainActivity.kt",
+        "app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/SdkConfigurationDialog.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::lib->app-sdk-flutter-client::android/app:co_change",
+      "source": "ablecredit_sdk::lib",
+      "target": "app-sdk-flutter-client::android/app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.349,
+      "weight": 2,
+      "structural": false,
+      "contract_refs": [
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~android/app/src/main/res/values/colors.xml",
+        "lib/src/main/res/values/strings.xml~android/app/src/main/res/values/colors.xml"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::lib->app-sdk-flutter-client:co_change",
+      "source": "ablecredit_sdk::lib",
+      "target": "app-sdk-flutter-client",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.402,
+      "weight": 4,
+      "structural": false,
+      "contract_refs": [
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~lib/ablecredit-bridge.dart",
+        "lib/src/main/res/values/strings.xml~docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+        "lib/src/main/res/values/strings.xml~lib/ablecredit-bridge.dart"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::lib->app-sdk-java-client::app:co_change",
+      "source": "ablecredit_sdk::lib",
+      "target": "app-sdk-java-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.402,
+      "weight": 8,
+      "structural": false,
+      "contract_refs": [
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "ablecredit_sdk::lib->app-sdk-kotlin-client::app:co_change",
+      "source": "ablecredit_sdk::lib",
+      "target": "app-sdk-kotlin-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.503,
+      "weight": 15,
+      "structural": false,
+      "contract_refs": [
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "lib/src/main/java/com/ablecredit/sdk/data/repository/LoanRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+        "lib/src/main/java/com/ablecredit/sdk/data/repository/LoanRepository.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+        "lib/src/main/res/values/strings.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+        "lib/src/main/java/com/ablecredit/sdk/manager/AbleCredit.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "app-sdk-flutter-client->app-sdk-java-client::app:co_change",
+      "source": "app-sdk-flutter-client",
+      "target": "app-sdk-java-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.402,
+      "weight": 18,
+      "structural": false,
+      "contract_refs": [
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "app-sdk-flutter-client->app-sdk-kotlin-client::app:co_change",
+      "source": "app-sdk-flutter-client",
+      "target": "app-sdk-kotlin-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.402,
+      "weight": 7,
+      "structural": false,
+      "contract_refs": [
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "lib/ablecredit-bridge.dart~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "lib/src/widgets/sdk_configuration_dialog.dart~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "app-sdk-flutter-client::android/app->app-sdk-java-client::app:co_change",
+      "source": "app-sdk-flutter-client::android/app",
+      "target": "app-sdk-java-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.488,
+      "weight": 19,
+      "structural": false,
+      "contract_refs": [
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+        "android/app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "app-sdk-flutter-client::android/app->app-sdk-kotlin-client::app:co_change",
+      "source": "app-sdk-flutter-client::android/app",
+      "target": "app-sdk-kotlin-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.411,
+      "weight": 6,
+      "structural": false,
+      "contract_refs": [
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "android/app/build.gradle.kts~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "android/app/src/main/res/values/colors.xml~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "app-sdk-java-client::app->app-sdk-kotlin-client::app:co_change",
+      "source": "app-sdk-java-client::app",
+      "target": "app-sdk-kotlin-client::app",
+      "kind": "co_change",
+      "family": "history",
+      "match_type": "inferred",
+      "confidence": 0.474,
+      "weight": 20,
+      "structural": false,
+      "contract_refs": [
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/data/UserSdkConfiguration.kt",
+        "app/src/main/java/com/example/sdk_sample_java/util/ConfigFileImporter.java~app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java~app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/util/ConfigFileImporter.java~app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java~app/src/main/java/com/example/sdk_sample_kotlin/data/AbleCreditRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java~app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+        "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java~app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt"
+      ],
+      "strategy": null
+    },
+    {
+      "id": "task-backend->workflow-executor:http",
+      "source": "task-backend",
+      "target": "workflow-executor",
+      "kind": "http",
+      "family": "runtime",
+      "match_type": "exact",
+      "confidence": 0.85,
+      "weight": 2,
+      "structural": true,
+      "contract_refs": [
+        "http::POST::/api/v1/workflows",
+        "http::GET::/api/v1/workflows/{param}"
+      ],
+      "strategy": "unique_path"
+    },
+    {
+      "id": "task-backend->workflow_backend:http",
+      "source": "task-backend",
+      "target": "workflow_backend",
+      "kind": "http",
+      "family": "runtime",
+      "match_type": "exact",
+      "confidence": 0.85,
+      "weight": 1,
+      "structural": true,
+      "contract_refs": [
+        "http::GET::/auth/me"
+      ],
+      "strategy": "unique_path"
+    },
+    {
+      "id": "vkyc::data-push->vkyc::vkyc-core:event",
+      "source": "vkyc::data-push",
+      "target": "vkyc::vkyc-core",
+      "kind": "event",
+      "family": "runtime",
+      "match_type": "exact",
+      "confidence": 0.75,
+      "weight": 3,
+      "structural": true,
+      "contract_refs": [
+        "topic::audit-log-queue",
+        "topic::data-push-queue",
+        "topic::notification-queue"
+      ],
+      "strategy": "exact_id"
+    }
+  ],
+  "diagnostics": {
+    "total_providers": 529,
+    "total_consumers": 35,
+    "total_links": 6,
+    "weak_link_count": 0,
+    "repo_breakdown": [
+      {
+        "repo": "ablecredit_sdk",
+        "providers_by_type": {
+          "data": 3
+        },
+        "consumers_by_type": {
+          "data": 6
+        },
+        "provider_count": 3,
+        "consumer_count": 6,
+        "providers_by_layer": {
+          "regex": 3
+        },
+        "consumers_by_layer": {
+          "regex": 6
+        },
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      },
+      {
+        "repo": "ai-node-executor",
+        "providers_by_type": {
+          "http": 12
+        },
+        "consumers_by_type": {},
+        "provider_count": 12,
+        "consumer_count": 0,
+        "providers_by_layer": {
+          "index": 10,
+          "regex": 2
+        },
+        "consumers_by_layer": {},
+        "http_consumers_unresolved": 3,
+        "topic_names_unresolved": 2
+      },
+      {
+        "repo": "collector",
+        "providers_by_type": {
+          "http": 319
+        },
+        "consumers_by_type": {
+          "http": 18
+        },
+        "provider_count": 319,
+        "consumer_count": 18,
+        "providers_by_layer": {
+          "regex": 319
+        },
+        "consumers_by_layer": {
+          "regex": 18
+        },
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      },
+      {
+        "repo": "task-backend",
+        "providers_by_type": {
+          "http": 124
+        },
+        "consumers_by_type": {
+          "http": 6
+        },
+        "provider_count": 124,
+        "consumer_count": 6,
+        "providers_by_layer": {
+          "regex": 124
+        },
+        "consumers_by_layer": {
+          "index": 6
+        },
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      },
+      {
+        "repo": "vkyc",
+        "providers_by_type": {
+          "http": 21,
+          "topic": 3
+        },
+        "consumers_by_type": {
+          "http": 2,
+          "topic": 3
+        },
+        "provider_count": 24,
+        "consumer_count": 5,
+        "providers_by_layer": {
+          "regex": 24
+        },
+        "consumers_by_layer": {
+          "regex": 5
+        },
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      },
+      {
+        "repo": "workflow-executor",
+        "providers_by_type": {
+          "http": 4
+        },
+        "consumers_by_type": {},
+        "provider_count": 4,
+        "consumer_count": 0,
+        "providers_by_layer": {
+          "regex": 4
+        },
+        "consumers_by_layer": {},
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      },
+      {
+        "repo": "workflow_backend",
+        "providers_by_type": {
+          "http": 43
+        },
+        "consumers_by_type": {},
+        "provider_count": 43,
+        "consumer_count": 0,
+        "providers_by_layer": {
+          "regex": 43
+        },
+        "consumers_by_layer": {},
+        "http_consumers_unresolved": 0,
+        "topic_names_unresolved": 0
+      }
+    ],
+    "unmatched_consumers": [
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::credit_tbl",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::media_files_tbl",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::location_tbl_old",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::location_tbl",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::loan_applications_old",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/DatabaseMigrations.kt",
+        "contract_id": "data::loan_applications_tbl",
+        "contract_type": "data",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/application",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/chatpd.js",
+        "contract_id": "http::GET::/api/v1/admin/borrowers",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/charts/query",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/tables/query",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/trace/query",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/overview/query",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::GET::/api/v1/reports/fetch-filters",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/charts/query",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/internal/application.js",
+        "contract_id": "http::GET::/nearbysearch",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/controllers/statbase/index.js",
+        "contract_id": "http::POST::/api/v1/application",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/aggregated_report.services.js",
+        "contract_id": "http::POST::/api/v1/print-pdf",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/application.js",
+        "contract_id": "http::POST::/api/v1/internal/organisation/submit-reports",
+        "contract_type": "http",
+        "reason": "external_host"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/auth.js",
+        "contract_id": "http::POST::/common/oauth2/v2.0/token",
+        "contract_type": "http",
+        "reason": "external_host"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/auth.js",
+        "contract_id": "http::GET::/v1.0/me",
+        "contract_type": "http",
+        "reason": "external_host"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/vkyc.js",
+        "contract_id": "http::POST::/internal/create-app",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/vkyc.js",
+        "contract_id": "http::POST::/internal/initiate-vkyc",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/workflow.services.js",
+        "contract_id": "http::POST::/api/v1/workflows/{param}",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/services/workflow.services.js",
+        "contract_id": "http::POST::/api/v1/render-pdf",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/services/executor.js",
+        "contract_id": "http::POST::/api/v1/workflow-templates/bulk-upsert",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/services/executor.js",
+        "contract_id": "http::GET::/api/v1/workflow-templates",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/services/executor.js",
+        "contract_id": "http::DELETE::/api/v1/workflow-templates/{param}",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/service/scoreme.js",
+        "contract_id": "http::POST::/kyc/external/uploadimagematchpercentage",
+        "contract_type": "http",
+        "reason": "no_provider"
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/service/scoreme.js",
+        "contract_id": "http::POST::/kyc/external/panadvanceinformation",
+        "contract_type": "http",
+        "reason": "no_provider"
+      }
+    ],
+    "unmatched_by_reason": {
+      "external_host": 3,
+      "no_provider": 26
+    },
+    "orphan_providers": [
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/entity/LoanEntity.kt",
+        "contract_id": "data::loan_entity",
+        "contract_type": "data",
+        "other_files": []
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/data/entity/LocationEntity.kt",
+        "contract_id": "data::location_entity",
+        "contract_type": "data",
+        "other_files": []
+      },
+      {
+        "repo": "ablecredit_sdk",
+        "file_path": "lib/src/main/java/com/ablecredit/sdk/media/data/entity/MediaFileEntity.kt",
+        "contract_id": "data::media_file_entity",
+        "contract_type": "data",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/main.py",
+        "contract_id": "http::GET::/health",
+        "contract_type": "http",
+        "other_files": [
+          "workflows/temporal_worker.py"
+        ]
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/local_files.py",
+        "contract_id": "http::GET::/v1/local-files/{param}/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/local_files.py",
+        "contract_id": "http::HEAD::/v1/local-files/{param}/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/noderuns.py",
+        "contract_id": "http::POST::/v1/noderuns",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/noderuns.py",
+        "contract_id": "http::POST::/v1/noderuns/upload",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/noderuns.py",
+        "contract_id": "http::GET::/v1/noderuns/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/nodes.py",
+        "contract_id": "http::GET::/v1/nodes/{param}/inputschema",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/nodes.py",
+        "contract_id": "http::GET::/v1/nodes/{param}/example",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/nodes.py",
+        "contract_id": "http::GET::/v1/nodes/{param}/outputschema",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "app/routes/v1/nodes.py",
+        "contract_id": "http::GET::/v1/nodes/{param}/outputexample",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "ai-node-executor",
+        "file_path": "workflows/temporal_worker.py",
+        "contract_id": "http::GET::/",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/admin_actions.routes.js",
+        "contract_id": "http::GET::/api/v1/admin-actions/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/admin_actions.routes.js",
+        "contract_id": "http::POST::/api/v1/admin-actions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_file_routes.js",
+        "contract_id": "http::GET::/api/v1/app/app-file/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::POST::/api/v1/app-reports/{param}/comment",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::GET::/api/v1/app-reports/{param}/comment",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::PUT::/api/v1/app-reports/{param}/comment/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::DELETE::/api/v1/app-reports/{param}/comment/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::GET::/api/v1/app-reports/get-for-edit",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::POST::/api/v1/app-reports/save-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::POST::/api/v1/app-reports/add-section-comment",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::GET::/api/v1/app-reports/get-report-versions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_reports.js",
+        "contract_id": "http::GET::/api/v1/app-reports/get-report-versions/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/app_version.js",
+        "contract_id": "http::GET::/api/v1/app/app-version/latest",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/init",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/create-old",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/save-section",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/list2",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/search-suggestions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/refetch",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/get-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/get-reports-app",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/download-application-report/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/download-application-assets/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/report-feedback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/regenerate-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/get-pd-files",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/file-locations",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/listapplicationsbyorg",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/get-by-customer-application-id",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/checklist",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/context",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/get-all-forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/ask-consent",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/save-consent",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/close-visit",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/add-location",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/add-validation",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/update-persona",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/send-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/save-crif",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::PUT::/api/v1/app/applications/update-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::PUT::/api/v1/app/applications/publish-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/send-video-pd-link",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/assign-users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/handle-action",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/initiate-video-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/initiate-video-pd-v2",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/reject",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/reopen",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/comments",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/comments",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/app-logs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::POST::/api/v1/app/applications/update-render-data",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/{param}/reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application.js",
+        "contract_id": "http::GET::/api/v1/app/applications/searchby",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::POST::/api/v1/app/application-files/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::POST::/api/v1/app/application-files/create-v2",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::POST::/api/v1/app/application-files/create-v3",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::GET::/api/v1/app/application-files/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::GET::/api/v1/app/application-files/getfiles",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/application_file.js",
+        "contract_id": "http::POST::/api/v1/app/application-files/map-application",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/api/v1/auth/login",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/api/v1/auth/verify",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/api/v1/auth/logout",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/api/v1/auth/refresh-auth-tokens",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::GET::/api/v1/auth/azure-oauth-callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/api/v1/auth/get-authorization-url",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::POST::/api/v1/dashboard/branches/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::POST::/api/v1/dashboard/branches/bulk-create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::GET::/api/v1/dashboard/branches/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::GET::/api/v1/dashboard/branches/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::GET::/api/v1/dashboard/branches/search",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/branch.js",
+        "contract_id": "http::POST::/api/v1/dashboard/branches/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/bureau.js",
+        "contract_id": "http::GET::/api/v1/app/bureau/get-crif-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/callbacks.js",
+        "contract_id": "http::GET::/api/v1/app/callbacks/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/callbacks.js",
+        "contract_id": "http::GET::/api/v1/app/callbacks/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/callbacks.js",
+        "contract_id": "http::POST::/api/v1/app/callbacks/retry",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/callbacks.js",
+        "contract_id": "http::POST::/api/v1/app/callbacks/trigger-cam-available",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dash.js",
+        "contract_id": "http::GET::/api/v1/dashboard/tabs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dash.js",
+        "contract_id": "http::GET::/api/v1/dashboard/home",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dash.js",
+        "contract_id": "http::GET::/api/v1/dashboard/forms/data",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dash.js",
+        "contract_id": "http::DELETE::/api/v1/dashboard/forms/{param}/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dash.js",
+        "contract_id": "http::POST::/api/v1/dashboard/forms/{param}/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/invitation",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/file",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/file_v2",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/archive",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::POST::/api/v1/external/applications/save-file",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::POST::/api/v1/external/applications/save-location",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/external.js",
+        "contract_id": "http::GET::/api/v1/external/files/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/groups.js",
+        "contract_id": "http::POST::/api/v1/dashboard/groups/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/groups.js",
+        "contract_id": "http::POST::/api/v1/dashboard/groups/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/groups.js",
+        "contract_id": "http::GET::/api/v1/dashboard/groups/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/groups.js",
+        "contract_id": "http::GET::/api/v1/dashboard/groups/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/groups.js",
+        "contract_id": "http::DELETE::/api/v1/dashboard/groups/delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/auth/admin-token",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/organisation/submit-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/organisation/simulate-report-submission",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/organisation/setup-forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/generate-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/file-to-base64",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/retrigger",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/trigger-app-jobs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/trigger-transcribe",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/retrigger-all",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/run-workflow",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application-jobs/trigger-inventory-analysis",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/fulfil",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/fulfil-failed",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/fetch-business-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/{param}/validate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/record-event",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/attach-video-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/add-video-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/add-videopd-image",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/application/fix-transcript",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/geolocation",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/load-loan-details",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/bulk-email-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/bulk-los-push-customer-application",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/bulk-los-sync",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/hit-callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/{param}/retry-partner-event",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/test-complete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::GET::/api/v1/internal/application/files/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::GET::/api/v1/internal/application/workflow_config/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/receive-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/workflow-callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::GET::/api/v1/internal/applications/{param}/workflow-update-data",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/regenerate-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/api/v1/internal/applications/recreate-workflow",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal_sns.js",
+        "contract_id": "http::POST::/api/v1/internal/sns/verification-pending",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal_sns.js",
+        "contract_id": "http::POST::/api/v1/internal/sns/inventory-analysis",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal_vkyc.js",
+        "contract_id": "http::POST::/api/v1/internal/vkyc/update-status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/get-for-edit",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/create-credentials",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/get-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/set-api-key",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/set-sdk-key",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/user-dump",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::GET::/api/v1/dashboard/organisations/download-api-keys",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/publish",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/save-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/organisation.js",
+        "contract_id": "http::POST::/api/v1/dashboard/organisations/add-forms-to-org",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/api/v1/partners/applications/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/api/v1/partners/applications/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/api/v1/partners/applications/delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/api/v1/partners/applications/{param}/assets",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/api/v1/partners/applications/{param}/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/api/v1/partners/applications/customer/{param}/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/api/v1/partners/applications/applicants/add",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/client-login",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::GET::/api/v3/partners/applications",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/applications",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/application-context",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/applications/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/applications/reject",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/applications/assign",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::POST::/api/v3/partners/applications/initiate-video-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::GET::/api/v3/partners/personas",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/partnerv3.routes.js",
+        "contract_id": "http::GET::/api/v3/partners/form-schema",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/process_track_routes.js",
+        "contract_id": "http::GET::/api/v1/app/process-track/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/product.js",
+        "contract_id": "http::POST::/api/v1/dashboard/products/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/product.js",
+        "contract_id": "http::POST::/api/v1/dashboard/products/update-status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/product.js",
+        "contract_id": "http::POST::/api/v1/dashboard/products/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/product.js",
+        "contract_id": "http::GET::/api/v1/dashboard/products/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/product.js",
+        "contract_id": "http::GET::/api/v1/dashboard/products/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::GET::/api/v1/dashboard/roles/resources",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::GET::/api/v1/dashboard/roles/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::GET::/api/v1/dashboard/roles/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::POST::/api/v1/dashboard/roles/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::POST::/api/v1/dashboard/roles/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::DELETE::/api/v1/dashboard/roles/delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/roles.js",
+        "contract_id": "http::POST::/api/v1/dashboard/roles/create-role",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/root.js",
+        "contract_id": "http::GET::/",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/root.js",
+        "contract_id": "http::GET::/api/v1/app-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/ping",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/me",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/applications",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/applications",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/applications/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/applications/reject",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/applications/file/upload",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/applications/file/signed-url",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/applications/close-visit",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/personas",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::GET::/api/v3/sdk/configuration",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/sdkv3.routes.js",
+        "contract_id": "http::POST::/api/v3/sdk/logs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/tokens.js",
+        "contract_id": "http::POST::/api/v1/tokens/generate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/update",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/bulk-create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/add-test-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/list-test-users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/get-test-user-otp",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/invite",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/view",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/search-suggestions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/pending",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/search",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/change-role",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/add-role",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/remove-role",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/set-branch-roles",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/set-groups",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/add-admin",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/enable",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/set-profile-image",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/register-fcm",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::POST::/api/v1/dashboard/users/register-web-fcm",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/users.js",
+        "contract_id": "http::GET::/api/v1/dashboard/users/audit-logs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/verify-vpd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/verify-identity-code",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/livekit-webhook",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/resend-invite",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::GET::/api/v1/videopd/get-app-details",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::GET::/api/v1/videopd/context",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/save-questions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/videopd.js",
+        "contract_id": "http::POST::/api/v1/videopd/complete-video-pd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/vkyc.js",
+        "contract_id": "http::POST::/api/v1/vkyc/initiate-vkyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/workflow.js",
+        "contract_id": "http::PUT::/api/v1/workflow/toggle",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/workflow.js",
+        "contract_id": "http::PUT::/api/v1/workflow/name/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/workflow.js",
+        "contract_id": "http::GET::/api/v1/workflow/name/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/get",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/get-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/save-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/preview",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/publish-cam",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/get-enhanced-audios",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/add-assignee",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/remove-assignee",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/update-assignment",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/get-file",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::DELETE::/api/v1/dashboard/applications/remove-app",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/update-section",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/app-job-events",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/trigger-app-job-events",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/application-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/{param}/reports/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/soft-delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/update-status-to-created",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/files",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/submit-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::POST::/api/v1/dashboard/applications/email-report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/applications.js",
+        "contract_id": "http::GET::/api/v1/dashboard/applications/app-logs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/chatpd.js",
+        "contract_id": "http::GET::/api/v1/dashboard/chatpd/applications/list",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/forms.routes.js",
+        "contract_id": "http::GET::/api/v1/dashboard/forms/default",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/forms.routes.js",
+        "contract_id": "http::GET::/api/v1/dashboard/forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/forms.routes.js",
+        "contract_id": "http::POST::/api/v1/dashboard/forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/forms.routes.js",
+        "contract_id": "http::POST::/api/v1/dashboard/forms/soft-delete/{param}/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding.js",
+        "contract_id": "http::POST::/api/v1/dashboard/onboarding/users/upload-excel",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding.js",
+        "contract_id": "http::POST::/api/v1/dashboard/onboarding/branches/upload-excel",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding.js",
+        "contract_id": "http::GET::/api/v1/dashboard/onboarding/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/users/upload-excel-template",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/users/upload-excel-instructions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/users/upload-excel",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/branches/upload-excel-template",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/branches/upload-excel-instructions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/branches/upload-excel",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/branches/add-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/branches/remove-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/departments",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/departments",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/departments/add-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/departments/remove-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::GET::/api/v2/dashboard/onboarding/vendors",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/vendors",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/vendors/add-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/onboarding_v2.js",
+        "contract_id": "http::POST::/api/v2/dashboard/onboarding/vendors/remove-user",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::GET::/api/v1/dashboard/config/configs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::GET::/api/v1/dashboard/config/default-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::POST::/api/v1/dashboard/config/update-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::POST::/api/v2/dashboard/config/update-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::GET::/api/v1/dashboard/config/forms",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/org_config.js",
+        "contract_id": "http::POST::/api/v1/dashboard/config/update-form",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::GET::/api/v1/dashboard/reports/general",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::GET::/api/v1/dashboard/reports/fetch-filters",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/dashboard/reports/charts",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/dashboard/reports/tables",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/dashboard/reports/trace",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/dashboard/reports/overview",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::GET::/api/v1/dashboard/reports/list-charts",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::POST::/api/v1/dashboard/reports/save-chart",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/reports.js",
+        "contract_id": "http::GET::/api/v1/dashboard/reports/execute-chart",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::POST::/api/v1/dashboard/transcripts/remove",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::GET::/api/v1/dashboard/transcripts/application/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::GET::/api/v1/dashboard/transcripts/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::PUT::/api/v1/dashboard/transcripts/{param}/segment/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::PUT::/api/v1/dashboard/transcripts/{param}/segment/{param}/status/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::POST::/api/v1/dashboard/transcripts/{param}/segment/{param}/ticket",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::POST::/api/v1/dashboard/transcripts/reopen",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::GET::/api/v1/dashboard/transcripts/{param}/segment/{param}/ticket",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::PUT::/api/v1/dashboard/transcripts/transcript-ticket/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/dashboard/transcripts.js",
+        "contract_id": "http::PUT::/api/v1/dashboard/transcripts/application/{param}/publish",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/internal/app_version.js",
+        "contract_id": "http::POST::/api/v1/internal/app-version/ingest",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/statbase/index.js",
+        "contract_id": "http::POST::/api/v1/statbase/by-customer",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/application_v2.js",
+        "contract_id": "http::POST::/api/v2/app/applications/close-visit",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/auth_v2.js",
+        "contract_id": "http::POST::/api/v2/auth/login",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/auth_v2.js",
+        "contract_id": "http::POST::/api/v2/auth/verify",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::POST::/api/v2/partners/applications/create",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::POST::/api/v2/partners/applications/file/upload",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::GET::/api/v2/partners/applications/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::POST::/api/v2/partners/applications/reports/generate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::POST::/api/v2/partners/applications/locations/pd-location",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::POST::/api/v2/partners/ping",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "collector",
+        "file_path": "src/routes/v2/partner_v2.js",
+        "contract_id": "http::GET::/api/v2/partners/applications/get",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/question-sets/generate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/question-sets/jobs/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/pd/rebuild",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/pd/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/combined/rebuild",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/pd/reindex",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/pd/sections",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/pd/chat",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/generate-task",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/task-templates/{param}/chat",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/provision-executor-templates",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/migrate-v3",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/migrate-v3/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/import-v3-users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/import-v3-users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/repair-v3-user-roles",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/repair-v3-user-roles",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/import-v3-branches",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/import-v3-branches",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/config/export",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/config/import",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/categories/{param}/questions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::PUT::/v1/categories/{param}/questions",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/partner-key",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/partner-key",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/starter-config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/orgs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/orgs",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/orgs/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::PUT::/v1/config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::PATCH::/v1/config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/import-v3-s3",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/import-v3-s3",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/partner-push/pending",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/partner-push/backfill",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/task-templates",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::POST::/v1/task-templates",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::PUT::/v1/task-templates",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::PUT::/v1/task-templates/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::DELETE::/v1/task-templates/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/admin.js",
+        "contract_id": "http::GET::/v1/deliveries",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/config",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/bootstrap",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/graph",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/members",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/members/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/members/{param}/income-confirm",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::DELETE::/members/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/tasks",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/assignable-users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::DELETE::/tasks/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/tasks/{param}/assign",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/tasks/{param}/unassign",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/assign",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/tasks/{param}/members",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/tasks/{param}/link",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/tasks/{param}/unlink",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/tasks/{param}/draft",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/tasks/{param}/complete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/complete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/simulate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/report",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/reports/signed-url",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/sample-callbacks",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/echo-events",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/create-api-doc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/combined",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/legacy",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/legacy-sections",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/hydrated",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/tasks/{param}/hydrated",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/aggregate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/cases/{param}/aggregate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/deliveries",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/cases/{param}/deliveries/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::GET::/tasks/{param}/inference",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/collateral",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/collocation",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/cases/{param}/reject",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/members/{param}/consent/otp",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/members/{param}/consent/verify",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/members/reverse",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::PATCH::/cases/{param}/reopen",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/api.js",
+        "contract_id": "http::POST::/cases/{param}/generate-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/v1/auth/login",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/v1/auth/verify",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/v1/auth/sso",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/auth.js",
+        "contract_id": "http::POST::/v1/auth/refresh",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/files.js",
+        "contract_id": "http::POST::/files",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/files.js",
+        "contract_id": "http::GET::/files/{param}/raw",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/files.js",
+        "contract_id": "http::PATCH::/files/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/files.js",
+        "contract_id": "http::DELETE::/files/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/internal.js",
+        "contract_id": "http::POST::/v1/internal/executor-callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications",
+        "contract_type": "http",
+        "other_files": [
+          "src/routes/partnerV3Compat.js"
+        ]
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/applications",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/applications/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications/{param}/assign",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications/{param}/applicants",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications/{param}/applicants/reverse",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications/{param}/generate-reports",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::GET::/applications/{param}/status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::POST::/applications/{param}/collateral",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::PATCH::/applications/{param}/reject",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::PATCH::/applications/{param}/reopen",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/partner.js",
+        "contract_id": "http::DELETE::/applications/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::GET::/v1/branches",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::POST::/v1/branches",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::PUT::/v1/branches/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::DELETE::/v1/branches/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::GET::/v1/users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::POST::/v1/users",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::PUT::/v1/users/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::GET::/v1/users/{param}/otp",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::POST::/v1/users/{param}/otp",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/rbac.js",
+        "contract_id": "http::POST::/v1/users/{param}/delete",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/sso.js",
+        "contract_id": "http::GET::/v1/sso-connectors",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/sso.js",
+        "contract_id": "http::PUT::/v1/sso-connectors/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/sso.js",
+        "contract_id": "http::DELETE::/v1/sso-connectors/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "task-backend",
+        "file_path": "src/routes/sso.js",
+        "contract_id": "http::POST::/v1/sso-connectors/{param}/test",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/app.js",
+        "contract_id": "http::GET::/",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/external.routes.js",
+        "contract_id": "http::GET::/api/v1/external/files",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/internal.routes.js",
+        "contract_id": "http::POST::/api/v1/internal/create-app",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/internal.routes.js",
+        "contract_id": "http::POST::/api/v1/internal/initiate-vkyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/internal.routes.js",
+        "contract_id": "http::POST::/api/v1/internal/retrigger-data-push",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/verify-vpd",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::GET::/api/v1/vkyc/app-details",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::GET::/api/v1/vkyc/capture-types",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::GET::/api/v1/vkyc/reference-status",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/upload",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/capture",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/submit-form",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/reject-kyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/pending-kyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/approve-kyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/vkyc.routes.js",
+        "contract_id": "http::POST::/api/v1/vkyc/complete-kyc",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "vkyc-core/src/routes/webhook.routes.js",
+        "contract_id": "http::POST::/api/v1/webhook/livekit-webhook",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "websocket_proxy/src/app.js",
+        "contract_id": "http::GET::/",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "websocket_proxy/src/routes/internal.route.js",
+        "contract_id": "http::POST::/api/v1/internal/register-room",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "websocket_proxy/src/routes/internal.route.js",
+        "contract_id": "http::POST::/api/v1/internal/egress-watchdog",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "vkyc",
+        "file_path": "websocket_proxy/src/routes/webhook.route.js",
+        "contract_id": "http::POST::/api/v1/webhook/livekit-webhook",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow-executor",
+        "file_path": "src/routes/router.ts",
+        "contract_id": "http::POST::/api/v1/workflows/{param}/signal",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow-executor",
+        "file_path": "src/routes/router.ts",
+        "contract_id": "http::POST::/api/v1/internal/workflow/callback",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/app.ts",
+        "contract_id": "http::GET::/health",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/auth.ts",
+        "contract_id": "http::POST::/auth/google",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::GET::/configurations",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::POST::/configurations",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::GET::/configurations/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::PUT::/configurations/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::DELETE::/configurations/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::POST::/configurations/{param}/duplicate",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::POST::/configurations/{param}/clone",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::POST::/configurations/{param}/nodes",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::PUT::/configurations/{param}/nodes/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::DELETE::/configurations/{param}/nodes/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::POST::/configurations/{param}/triggers",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::PUT::/configurations/{param}/triggers/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/configurations.ts",
+        "contract_id": "http::DELETE::/configurations/{param}/triggers/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/nodes",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::POST::/master/nodes",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/nodes/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::PUT::/master/nodes/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::DELETE::/master/nodes/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/rules",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::POST::/master/rules",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/rules/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::PUT::/master/rules/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::DELETE::/master/rules/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/fields",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::POST::/master/fields",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/fields/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::PUT::/master/fields/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::DELETE::/master/fields/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/topics",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::POST::/master/topics",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/topics/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::PUT::/master/topics/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::DELETE::/master/topics/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/image-keys",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::POST::/master/image-keys",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::GET::/master/image-keys/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::PUT::/master/image-keys/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/master.ts",
+        "contract_id": "http::DELETE::/master/image-keys/{param}",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/organisations.ts",
+        "contract_id": "http::GET::/organisations",
+        "contract_type": "http",
+        "other_files": []
+      },
+      {
+        "repo": "workflow_backend",
+        "file_path": "src/routes/organisations.ts",
+        "contract_id": "http::GET::/organisations/{param}",
+        "contract_type": "http",
+        "other_files": []
+      }
+    ],
+    "in_service_consumers": [],
+    "providers_by_layer": {
+      "index": 10,
+      "regex": 519
+    },
+    "consumers_by_layer": {
+      "index": 6,
+      "regex": 29
+    },
+    "http_consumers_unresolved": 3,
+    "http_consumer_coverage": 0.41935483870967744,
+    "http_consumers_linked": 3,
+    "http_link_coverage": 0.04838709677419355,
+    "symbol_identity": {
+      "consumer": {
+        "total": 35,
+        "bound": 35,
+        "unindexed_file": 0,
+        "bound_ratio": 1.0,
+        "bound_ratio_indexed": 1.0
+      },
+      "provider": {
+        "total": 529,
+        "bound": 30,
+        "unindexed_file": 284,
+        "bound_ratio": 0.05671077504725898,
+        "bound_ratio_indexed": 0.12244897959183673
+      }
+    },
+    "schema_coverage": {
+      "total": 529,
+      "bound": 30,
+      "recovered": 10,
+      "shared_symbol": 7,
+      "unsupported_language": 0,
+      "non_callable": 11,
+      "eligible": 12,
+      "recovered_ratio": 0.01890359168241966,
+      "recovered_ratio_eligible": 0.8333333333333334
+    },
+    "code_api": {
+      "manifests": 8,
+      "published": 8,
+      "unsupported_ecosystem": 0,
+      "providers": 0,
+      "consumers": 0,
+      "linked_providers": 0,
+      "published_ratio": 1.0,
+      "linked_ratio": null
+    },
+    "openapi": {
+      "documents": 0,
+      "parsed_documents": 0,
+      "unresolved_documents": 0,
+      "operations": 0,
+      "providers": 0,
+      "schemas_merged": 0,
+      "spec_only_providers": 0,
+      "request_states": {
+        "complete": 0,
+        "partial": 0,
+        "unsupported": 0,
+        "unresolved": 0
+      },
+      "response_states": {
+        "complete": 0,
+        "partial": 0,
+        "unsupported": 0,
+        "unresolved": 0
+      },
+      "refusal_reasons": {}
+    },
+    "unrecognised_call_files": {
+      "ablecredit-ios": 0,
+      "ablecredit-ios-sdk": 0,
+      "ablecredit_appv2": 0,
+      "ablecredit_infra": 1,
+      "ablecredit_sdk": 4,
+      "ableedgeai_android": 0,
+      "ai-node-executor": 3,
+      "app-sdk-flutter-client": 0,
+      "app-sdk-java-client": 0,
+      "app-sdk-kotlin-client": 0,
+      "collector": 15,
+      "infra101": 0,
+      "task-backend": 4,
+      "vkyc": 4,
+      "workflow-executor": 2,
+      "workflow_backend": 0
+    },
+    "unrecognised_call_file_count": 33,
+    "topic_names_unresolved": 3,
+    "unrecognised_message_files": {
+      "ablecredit-ios": 0,
+      "ablecredit-ios-sdk": 0,
+      "ablecredit_appv2": 0,
+      "ablecredit_infra": 1,
+      "ablecredit_sdk": 0,
+      "ableedgeai_android": 0,
+      "ai-node-executor": 40,
+      "app-sdk-flutter-client": 0,
+      "app-sdk-java-client": 0,
+      "app-sdk-kotlin-client": 0,
+      "collector": 6,
+      "infra101": 0,
+      "task-backend": 0,
+      "vkyc": 1,
+      "workflow-executor": 0,
+      "workflow_backend": 0
+    },
+    "unrecognised_message_file_count": 48
+  }
+}

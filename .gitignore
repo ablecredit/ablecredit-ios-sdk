@@ -7,3 +7,6 @@ graphify-out/.graphify_root
 # Generator caches: rebuilt by the tools (keep in the CI runner cache, not git)
 .ua/cache/
 graphify-out/cache/
+
+# Repowise local index (binary caches, rebuilt by repowise; exported text lives in docs/repowise/)
+.repowise/

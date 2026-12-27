@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-27T14:29:42.279422+00:00",
+  "rules_evaluated": 0,
+  "violations": [],
+  "cycles": [],
+  "violation_count": 0,
+  "cycle_count": 0,
+  "total_cycles": 0,
+  "total_capped": false,
+  "violating_repos": [],
+  "cycles_determined": true,
+  "evidence": {
+    "state": "partial",
+    "determined": true,
+    "summary": "14 of 19 service(s) have no detected dependency in either direction: ablecredit-ios, ablecredit-ios-sdk, ablecredit_appv2, ablecredit_sdk, ablecredit_sdk::app, ablecredit_sdk::lib, ai-node-executor, app-sdk-flutter-client, +6 more; 3 repo(s) were read but yielded no contracts, so they are not in the graph: ablecredit_infra, ableedgeai_android, infra101",
+    "reasons": [
+      {
+        "code": "isolated_services",
+        "state": "partial",
+        "message": "14 of 19 service(s) have no detected dependency in either direction: ablecredit-ios, ablecredit-ios-sdk, ablecredit_appv2, ablecredit_sdk, ablecredit_sdk::app, ablecredit_sdk::lib, ai-node-executor, app-sdk-flutter-client, +6 more",
+        "subjects": [
+          "ablecredit-ios",
+          "ablecredit-ios-sdk",
+          "ablecredit_appv2",
+          "ablecredit_sdk",
+          "ablecredit_sdk::app",
+          "ablecredit_sdk::lib",
+          "ai-node-executor",
+          "app-sdk-flutter-client",
+          "app-sdk-flutter-client::android/app",
+          "app-sdk-java-client::app",
+          "app-sdk-kotlin-client",
+          "app-sdk-kotlin-client::app",
+          "collector",
+          "vkyc::websocket_proxy"
+        ]
+      },
+      {
+        "code": "repos_without_contracts",
+        "state": "partial",
+        "message": "3 repo(s) were read but yielded no contracts, so they are not in the graph: ablecredit_infra, ableedgeai_android, infra101",
+        "subjects": [
+          "ablecredit_infra",
+          "ableedgeai_android",
+          "infra101"
+        ]
+      }
+    ],
+    "services": 19,
+    "runtime_edges": 3,
+    "build_edges": 0,
+    "providers": 529,
+    "consumers": 35
+  }
+}

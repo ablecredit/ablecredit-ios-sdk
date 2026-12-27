@@ -1,0 +1,6187 @@
+{
+  "version": 4,
+  "generated_at": "2026-12-27T14:29:37.151049+00:00",
+  "co_changes": [
+    {
+      "source_repo": "ablecredit-ios",
+      "source_file": "Package.swift",
+      "target_repo": "ablecredit-ios-sdk",
+      "target_file": "README.md",
+      "strength": 0.645,
+      "frequency": 2,
+      "last_date": "2026-12-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "23448e38",
+            "target_sha": "23448e38",
+            "date": "2026-12-09",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "60f84a6f",
+            "target_sha": "3801c8ae",
+            "date": "2026-12-11",
+            "gap_hours": 23.9
+          }
+        ],
+        "max_gap_hours": 23.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.554,
+      "frequency": 4,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "51fe7c37",
+            "date": "2026-05-29",
+            "gap_hours": 2.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.537,
+      "frequency": 4,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "9e7a94eb",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "51fe7c37",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.503,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.503,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.503,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.503,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": ".gitignore",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": ".gitignore",
+      "strength": 0.5,
+      "frequency": 2,
+      "last_date": "2026-12-27",
+      "evidence": {
+        "authors": [
+          "sourcebot-arch@example.local",
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "333cd96e",
+            "target_sha": "333cd96e",
+            "date": "2026-12-27",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "04d8aeeb",
+            "target_sha": "04d8aeeb",
+            "date": "2026-04-30",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.496,
+      "frequency": 4,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "51fe7c37",
+            "date": "2026-05-29",
+            "gap_hours": 2.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "strength": 0.488,
+      "frequency": 4,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "17ebfad0",
+            "date": "2026-04-30",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          }
+        ],
+        "max_gap_hours": 16.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.488,
+      "frequency": 4,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "9e7a94eb",
+            "date": "2026-04-30",
+            "gap_hours": 16.8
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          }
+        ],
+        "max_gap_hours": 16.8
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "ad3ee133",
+            "date": "2026-04-29",
+            "gap_hours": 17.4
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 16.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "ad3ee133",
+            "date": "2026-04-29",
+            "gap_hours": 17.4
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 17.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 16.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 16.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "ad3ee133",
+            "date": "2026-04-29",
+            "gap_hours": 17.4
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "ad3ee133",
+            "date": "2026-04-29",
+            "gap_hours": 1.3
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.483,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.477,
+      "frequency": 4,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "9e7a94eb",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/AbleCreditRepository.java",
+      "strength": 0.476,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "51fe7c37",
+            "date": "2026-05-29",
+            "gap_hours": 2.9
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/UserSdkConfiguration.kt",
+      "strength": 0.474,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.2
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/UserSdkConfiguration.kt",
+      "strength": 0.474,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "9e7a94eb",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.445,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.445,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/util/ConfigFileImporter.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+      "strength": 0.425,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "af0c8052",
+            "target_sha": "507e217e",
+            "date": "2026-05-21",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+      "strength": 0.417,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.2
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_appv2",
+      "source_file": "v2/lib/loans/ui/loan_list_component.dart",
+      "target_repo": "ablecredit_sdk",
+      "target_file": "app/src/main/java/com/ablecredit/testapp/ui/scenarios/ScenariosFragment.kt",
+      "strength": 0.417,
+      "frequency": 2,
+      "last_date": "2026-06-25",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "66d05e9c",
+            "target_sha": "86605477",
+            "date": "2026-06-24",
+            "gap_hours": 6.8
+          },
+          {
+            "source_sha": "ad7c676b",
+            "target_sha": "8d0765df",
+            "date": "2026-06-25",
+            "gap_hours": 7.6
+          }
+        ],
+        "max_gap_hours": 7.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.416,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "51fe7c37",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.416,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 16.6
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.416,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.416,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.411,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 1.1
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.411,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.411,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "9e7a94eb",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+      "strength": 0.41,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "9e7a94eb",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/data/repository/LoanRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/data/repository/LoanRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/FlowStepsRepository.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/FlowConfigDialog.kt",
+      "strength": 0.405,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 18.3
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 18.8
+          }
+        ],
+        "max_gap_hours": 18.8
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 18.8
+          }
+        ],
+        "max_gap_hours": 18.8
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 4.2
+          }
+        ],
+        "max_gap_hours": 4.2
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 4.2
+          }
+        ],
+        "max_gap_hours": 4.2
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "lib/ablecredit-bridge.dart",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 1.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 1.9
+          }
+        ],
+        "max_gap_hours": 1.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "docs/ABLECREDIT_AAR_FLUTTER_INTEGRATION.md",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/ablecredit-bridge.dart",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ManualJavaClientApp.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ui/home/HomeFragment.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.402,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/AndroidManifest.xml",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "3d14df9a",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "d1696461",
+            "date": "2026-06-15",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ManualKotlinClientApp.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/SampleLoanCaseData.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/LoanCaseItem.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/ResultDialogContent.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/model/UserSdkConfiguration.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/LoanCaseRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/SdkConfigRepository.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/WrapperSettingsRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/MainActivity.kt",
+      "strength": 0.401,
+      "frequency": 2,
+      "last_date": "2026-06-15",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d1696461",
+            "target_sha": "28d755e6",
+            "date": "2026-06-15",
+            "gap_hours": 23.5
+          }
+        ],
+        "max_gap_hours": 23.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/build.gradle.kts",
+      "strength": 0.395,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "17ebfad0",
+            "date": "2026-04-30",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "strength": 0.395,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "17ebfad0",
+            "date": "2026-04-30",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          }
+        ],
+        "max_gap_hours": 16.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/manager/AbleCredit.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/SdkConfigRepository.kt",
+      "strength": 0.394,
+      "frequency": 3,
+      "last_date": "2026-05-29",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "82b5befc",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 2.7
+          },
+          {
+            "source_sha": "b7fa8a72",
+            "target_sha": "507e217e",
+            "date": "2026-05-21",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 3.0
+          }
+        ],
+        "max_gap_hours": 3.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/DropdownItemsRepository.java",
+      "strength": 0.394,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "acf5ad25",
+            "date": "2026-05-29",
+            "gap_hours": 2.9
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+      "strength": 0.39,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "13928e3f",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 3.0
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 3.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+      "strength": 0.39,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.2
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 0.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+      "strength": 0.39,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+      "strength": 0.39,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/util/ConfigFileImporter.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/CustomItemsRepository.kt",
+      "strength": 0.39,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "strength": 0.381,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "strength": 0.381,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "20e70946",
+            "date": "2026-06-11",
+            "gap_hours": 0.3
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.373,
+      "frequency": 3,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 16.6
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/SdkConfigRepository.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/dashboard/DashboardActivity.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "82b5befc",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 2.7
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 2.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/build.gradle.kts",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "lib/src/widgets/sdk_configuration_dialog.dart",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 16.9
+          },
+          {
+            "source_sha": "20e70946",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          }
+        ],
+        "max_gap_hours": 16.9
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/LoanCaseRepository.kt",
+      "strength": 0.372,
+      "frequency": 2,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "9e7a94eb",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_appv2",
+      "source_file": "v2/lib/forms/components/image_ui/image_component.dart",
+      "target_repo": "ablecredit_sdk",
+      "target_file": "app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt",
+      "strength": 0.371,
+      "frequency": 2,
+      "last_date": "2026-05-29",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "23609c10",
+            "target_sha": "48006f89",
+            "date": "2026-05-14",
+            "gap_hours": 21.7
+          },
+          {
+            "source_sha": "13050dc2",
+            "target_sha": "baef12ee",
+            "date": "2026-05-29",
+            "gap_hours": 20.2
+          }
+        ],
+        "max_gap_hours": 21.7
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/MainActivity.kt",
+      "strength": 0.371,
+      "frequency": 2,
+      "last_date": "2026-05-29",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "48006f89",
+            "target_sha": "d1bb1901",
+            "date": "2026-05-14",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.2
+          }
+        ],
+        "max_gap_hours": 0.2
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/util/ConfigFileImporter.kt",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/main/dialog/SdkConfigurationDialog.kt",
+      "strength": 0.371,
+      "frequency": 2,
+      "last_date": "2026-05-29",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "48006f89",
+            "target_sha": "d1bb1901",
+            "date": "2026-05-14",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "baef12ee",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.2
+          }
+        ],
+        "max_gap_hours": 0.2
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/AbleCreditRepository.kt",
+      "strength": 0.363,
+      "frequency": 2,
+      "last_date": "2026-05-29",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "9e7a94eb",
+            "target_sha": "ab20888a",
+            "date": "2026-04-30",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "51fe7c37",
+            "target_sha": "9a10bfde",
+            "date": "2026-05-29",
+            "gap_hours": 0.1
+          }
+        ],
+        "max_gap_hours": 0.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/build.gradle.kts",
+      "strength": 0.36,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "0dcc59d8",
+            "target_sha": "1ccf5d87",
+            "date": "2026-04-29",
+            "gap_hours": 16.1
+          },
+          {
+            "source_sha": "d9b7dab1",
+            "target_sha": "17ebfad0",
+            "date": "2026-04-30",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          }
+        ],
+        "max_gap_hours": 16.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/build.gradle.kts",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.36,
+      "frequency": 3,
+      "last_date": "2026-06-11",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "1ccf5d87",
+            "target_sha": "20e9426c",
+            "date": "2026-04-29",
+            "gap_hours": 0.5
+          },
+          {
+            "source_sha": "17ebfad0",
+            "target_sha": "9e7a94eb",
+            "date": "2026-04-30",
+            "gap_hours": 16.8
+          },
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          }
+        ],
+        "max_gap_hours": 16.8
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 18.8
+          }
+        ],
+        "max_gap_hours": 18.8
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/res/values/strings.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/build.gradle.kts",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "d375b78d",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 4.2
+          }
+        ],
+        "max_gap_hours": 4.2
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/AndroidManifest.xml",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/data/repository/AbleCreditRepository.kt",
+      "target_repo": "app-sdk-flutter-client",
+      "target_file": "android/app/src/main/res/values/colors.xml",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "7932d943",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "7d1f2faf",
+            "date": "2026-06-17",
+            "gap_hours": 21.4
+          }
+        ],
+        "max_gap_hours": 21.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/UserSdkConfiguration.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/dialog/CreateLoanDialog.java",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/res/values/colors.xml",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.349,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "7932d943",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 3.1
+          }
+        ],
+        "max_gap_hours": 3.1
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/home/HomeFragment.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "app/src/main/java/com/ablecredit/testapp/ui/main/dialog/FlowConfigDialog.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "c95e76d3",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 16.5
+          }
+        ],
+        "max_gap_hours": 16.5
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/data/repository/LoanCaseRepository.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "ablecredit_sdk",
+      "source_file": "lib/src/main/java/com/ablecredit/sdk/flow/LoanFlowActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/dashboard/DashboardActivity.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "3d14df9a",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.4
+          },
+          {
+            "source_sha": "7f4f45b8",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 19.0
+          }
+        ],
+        "max_gap_hours": 19.0
+      }
+    },
+    {
+      "source_repo": "app-sdk-flutter-client",
+      "source_file": "android/app/src/main/kotlin/com/ablecredit/flutter/app_sdk_flutter_client/MainActivity.kt",
+      "target_repo": "app-sdk-java-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_java/ui/main/SampleMainUi.java",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "20e70946",
+            "target_sha": "5617dedc",
+            "date": "2026-06-11",
+            "gap_hours": 0.1
+          },
+          {
+            "source_sha": "7d1f2faf",
+            "target_sha": "f33378e9",
+            "date": "2026-06-17",
+            "gap_hours": 2.4
+          }
+        ],
+        "max_gap_hours": 2.4
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/SampleLoanCaseData.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/home/HomeFragment.kt",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/data/repository/AbleCreditRepository.kt",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    },
+    {
+      "source_repo": "app-sdk-java-client",
+      "source_file": "app/src/main/java/com/example/sdk_sample_java/data/model/MainButtonState.java",
+      "target_repo": "app-sdk-kotlin-client",
+      "target_file": "app/src/main/java/com/example/sdk_sample_kotlin/ui/dashboard/DashboardActivity.kt",
+      "strength": 0.348,
+      "frequency": 2,
+      "last_date": "2026-06-17",
+      "evidence": {
+        "authors": [
+          "akshay.kapase@ablecredit.com"
+        ],
+        "commit_pairs": [
+          {
+            "source_sha": "5617dedc",
+            "target_sha": "e1851d2b",
+            "date": "2026-06-11",
+            "gap_hours": 0.0
+          },
+          {
+            "source_sha": "f33378e9",
+            "target_sha": "53b7cab8",
+            "date": "2026-06-17",
+            "gap_hours": 0.7
+          }
+        ],
+        "max_gap_hours": 0.7
+      }
+    }
+  ],
+  "package_deps": [],
+  "package_diagnostics": [],
+  "repo_summaries": {
+    "ableedgeai_android": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ablecredit-ios": {
+      "cross_repo_edge_count": 1,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ablecredit-ios-sdk": {
+      "cross_repo_edge_count": 1,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ablecredit_appv2": {
+      "cross_repo_edge_count": 2,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ablecredit_infra": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ablecredit_sdk": {
+      "cross_repo_edge_count": 129,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "ai-node-executor": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "app-sdk-flutter-client": {
+      "cross_repo_edge_count": 77,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "app-sdk-java-client": {
+      "cross_repo_edge_count": 107,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "app-sdk-kotlin-client": {
+      "cross_repo_edge_count": 83,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "collector": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "infra101": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "task-backend": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "vkyc": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "workflow-executor": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    },
+    "workflow_backend": {
+      "cross_repo_edge_count": 0,
+      "package_diagnostics_emitted": 0,
+      "package_diagnostic_codes": []
+    }
+  },
+  "total_co_changes": 556,
+  "total_package_diagnostics": 0
+}
