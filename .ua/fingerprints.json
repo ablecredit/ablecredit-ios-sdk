@@ -1,0 +1,88 @@
+{
+  "version": "1.0.0",
+  "analysisPolicy": "raw-bytes-v3",
+  "gitCommitHash": "69584750f12971e9d6a74ebf97fa8be281d229d7",
+  "generatedAt": "2026-12-27T11:08:39.744Z",
+  "files": {
+    ".claude/settings.json": {
+      "filePath": ".claude/settings.json",
+      "contentHash": "7076a8b80113c7ac92c1bfee3ae0e05f781709e85a864b2499615ebc6572cef1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 38,
+      "hasStructuralAnalysis": false
+    },
+    ".gitattributes": {
+      "filePath": ".gitattributes",
+      "contentHash": "d1580533de3f8a648e168aa83833886a092e0e07cee9da22df8aea2c31a4e428",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "CLAUDE.md": {
+      "filePath": "CLAUDE.md",
+      "contentHash": "d645e24b6734af37448a3d1872a68ec3044a0e21a0ace0321bc2cf0815a8e577",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": false
+    },
+    "Package.swift": {
+      "filePath": "Package.swift",
+      "contentHash": "a42cc74174f6c006880b42d3093a4c1a34ef689158943d5e7a3bf2d528820747",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "PackageDescription",
+          "specifiers": [
+            "PackageDescription"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 36,
+      "hasStructuralAnalysis": true
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "fb5a61bdb50597014c367ac141ab177bd78d92da788fc6085837f3eff99c04f1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 195,
+      "hasStructuralAnalysis": false
+    },
+    "Sources/AbleCredit/Exports.swift": {
+      "filePath": "Sources/AbleCredit/Exports.swift",
+      "contentHash": "42f0dd74904c4d5e507091a8f9419ba74d7b2f81f6e03e569b39dbfc820e1d98",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "AbleCreditCore",
+          "specifiers": [
+            "AbleCreditCore"
+          ]
+        },
+        {
+          "source": "AbleCreditUI",
+          "specifiers": [
+            "AbleCreditUI"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "version": "1.0.0",
+  "analysis": {
+    "version": 1,
+    "runId": "4283e8b8-3508-4860-9543-c8af4143718d",
+    "status": "complete",
+    "expectedFiles": [
+      ".claude/settings.json",
+      ".gitattributes",
+      "CLAUDE.md",
+      "Package.swift",
+      "README.md",
+      "Sources/AbleCredit/Exports.swift"
+    ],
+    "completedFiles": [
+      ".claude/settings.json",
+      ".gitattributes",
+      "CLAUDE.md",
+      "Package.swift",
+      "README.md",
+      "Sources/AbleCredit/Exports.swift"
+    ],
+    "failures": []
+  },
+  "project": {
+    "name": "AbleCredit",
+    "languages": [
+      "json",
+      "markdown",
+      "swift"
+    ],
+    "frameworks": [],
+    "description": "Swift Package for integrating AbleCredit into iOS apps: create cases, capture business photos and audio, and generate reports. The repository hosts the package manifest and release binaries.",
+    "analyzedAt": "2026-12-27T11:08:39.799Z",
+    "gitCommitHash": "69584750f12971e9d6a74ebf97fa8be281d229d7"
+  },
+  "nodes": [
+    {
+      "id": "config:.claude/settings.json",
+      "type": "config",
+      "name": "settings.json",
+      "filePath": ".claude/settings.json",
+      "summary": "Claude Code project settings registering graphify hook-guard commands for pre-tool-use search/read interception and post-compact session start.",
+      "tags": [
+        "configuration",
+        "hooks",
+        "tooling",
+        "graphify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.gitattributes",
+      "type": "file",
+      "name": ".gitattributes",
+      "filePath": ".gitattributes",
+      "summary": "Git attributes file assigning a custom merge driver named graphify to the generated graphify-out/graph.json.",
+      "tags": [
+        "git",
+        "configuration",
+        "merge-driver"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:CLAUDE.md",
+      "type": "document",
+      "name": "CLAUDE.md",
+      "filePath": "CLAUDE.md",
+      "summary": "Agent instructions telling Claude to consult the graphify knowledge graph before searching source and to rebuild it after code changes.",
+      "tags": [
+        "documentation",
+        "agent-instructions",
+        "graphify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Package.swift",
+      "type": "file",
+      "name": "Package.swift",
+      "filePath": "Package.swift",
+      "summary": "Generated Swift package manifest declaring AbleCredit and AbleCreditCore library products, two remote binary xcframework targets with checksums, and a thin source target re-exporting them (iOS 15+).",
+      "tags": [
+        "package-manifest",
+        "swift-package-manager",
+        "binary-target",
+        "build-system",
+        "release"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Uses SwiftPM binaryTarget with remote zip URLs and checksums for prebuilt xcframeworks."
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Public SDK guide covering requirements, installation via Xcode/SwiftPM/manual, quick start for cases, photos and audio, Objective-C usage, app setup, versioning and license.",
+      "tags": [
+        "documentation",
+        "sdk",
+        "ios",
+        "getting-started",
+        "entry-point"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Sources/AbleCredit/Exports.swift",
+      "type": "file",
+      "name": "Exports.swift",
+      "filePath": "Sources/AbleCredit/Exports.swift",
+      "summary": "Umbrella module source that re-exports AbleCreditCore and AbleCreditUI so a single import AbleCredit exposes both.",
+      "tags": [
+        "barrel",
+        "re-export",
+        "umbrella-module",
+        "swift"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Uses @_exported import to re-export dependent modules."
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:.claude/settings.json",
+      "target": "document:CLAUDE.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Package.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Sources/AbleCredit/Exports.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:Package.swift",
+      "target": "file:Sources/AbleCredit/Exports.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:sdk-source",
+      "name": "SDK Source",
+      "description": "Swift package manifest and the umbrella Exports.swift that re-exports the AbleCredit binary frameworks distributed via releases.",
+      "nodeIds": [
+        "file:Package.swift",
+        "file:Sources/AbleCredit/Exports.swift"
+      ]
+    },
+    {
+      "id": "layer:config",
+      "name": "Configuration",
+      "description": "Repository and tooling settings including Claude Code settings and git attributes.",
+      "nodeIds": [
+        "config:.claude/settings.json",
+        "file:.gitattributes"
+      ]
+    },
+    {
+      "id": "layer:documentation",
+      "name": "Documentation",
+      "description": "README for SDK consumers and CLAUDE.md guidance for AI-assisted work on the package.",
+      "nodeIds": [
+        "document:README.md",
+        "document:CLAUDE.md"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project Overview",
+      "description": "Start with the README, the public SDK guide for AbleCredit. It covers requirements, installation via Xcode, SwiftPM or manual setup, and quick starts for cases, photos and audio. It also covers Objective-C usage, app setup and versioning, and it documents the package manifest and the umbrella source file you will see next.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Package Manifest",
+      "description": "Package.swift declares the AbleCredit and AbleCreditCore library products for iOS 15+. It points to two remote binary xcframework targets pinned by checksum, plus a thin source target that wraps them. This shows that the SDK ships as prebuilt binaries rather than as source, and the README's installation steps describe this manifest.",
+      "nodeIds": [
+        "file:Package.swift"
+      ],
+      "languageLesson": "SwiftPM binaryTarget entries reference a remote zip URL plus a checksum, so consumers download prebuilt xcframeworks and SwiftPM verifies their integrity."
+    },
+    {
+      "order": 3,
+      "title": "Umbrella Entry Point",
+      "description": "Exports.swift is the only source file. It re-exports AbleCreditCore and AbleCreditUI, so one import AbleCredit exposes both modules. The manifest from the previous step depends on this thin target to give consumers a single import.",
+      "nodeIds": [
+        "file:Sources/AbleCredit/Exports.swift"
+      ],
+      "languageLesson": "@_exported import re-exports a dependency's public API to anyone who imports your module, which makes a barrel-style umbrella module possible in Swift."
+    },
+    {
+      "order": 4,
+      "title": "Tooling and Agent Guidance",
+      "description": "CLAUDE.md tells AI agents to consult the graphify knowledge graph before searching source and to rebuild it after code changes. The Claude settings file registers the hook commands that enforce this, and .gitattributes assigns a custom merge driver to the generated graph. None of these affect the SDK's runtime behavior, but they explain how the repository supports AI-assisted work.",
+      "nodeIds": [
+        "document:CLAUDE.md",
+        "config:.claude/settings.json",
+        "file:.gitattributes"
+      ]
+    }
+  ]
+}
