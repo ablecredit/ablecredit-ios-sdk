@@ -1,0 +1,20 @@
+{
+  "Package.swift": {
+    "mtime": 1798361521.4950888,
+    "seen": 1798361779.927499,
+    "ast_hash": "ed082e30ab493c636da656b57b74d865",
+    "semantic_hash": "ed082e30ab493c636da656b57b74d865"
+  },
+  "Sources/AbleCredit/Exports.swift": {
+    "mtime": 1798361521.4956193,
+    "seen": 1798361779.9275022,
+    "ast_hash": "2eff54c71b8c57f39be45318edd46073",
+    "semantic_hash": "2eff54c71b8c57f39be45318edd46073"
+  },
+  "README.md": {
+    "mtime": 1798361521.4952366,
+    "seen": 1798361779.927503,
+    "ast_hash": "f6261b532994758029985043b6921a88",
+    "semantic_hash": "f6261b532994758029985043b6921a88"
+  }
+}
